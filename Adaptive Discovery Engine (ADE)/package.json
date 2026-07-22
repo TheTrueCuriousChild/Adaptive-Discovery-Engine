@@ -1,0 +1,20 @@
+{
+  "name": "adaptive-discovery-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adaptive Discovery Engine (ADE) - a MERN recommendation and social discovery platform.",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "seed": "npm run seed --workspace server",
+    "lint": "npm run lint --workspace client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
